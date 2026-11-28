@@ -1,7 +1,19 @@
 {
- "modified": "2026-11-26",
+ "modified": "2026-11-28",
  "keep_days": 60,
  "items": [
+  {
+   "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWR5aTVJN3BWWUxCVlR3U0RJOTNjVkpPRWszd3lpVWg0NWFYc19qek9OZTAtVmpoV0YyakJsRXd1anBwRHY3aGhkQWJ5QTIwU0FQR3EyX3RMdGJta3lFYkFVbHUxZ2ZfODdxNGpCcEJMZ2poYnlvaDAzUExYZFBRbDJOeW_SAYQBQVVfeXFMTmFkeWk1STdwVllMQlZUd1NESTkzY1ZKT0VrM3d5aVVoNDVhWHNfanpPTmUwLVZqaFdGMmpCbEV3dWpwcER2N2hoZEFieUEyMFNBUEdxMl90THRibWt5RWJBVWx1MWdmXzg3cTRqQnBCTGdqaGJ5b2gwM1BMWGRQUWwyTnlv/?oc=5",
+   "title": "Limescale will vanish from taps in 15 minutes using 1 kitchen staple",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWR5aTVJN3BWWUxCVlR3U0RJOTNjVkpPRWszd3lpVWg0NWFYc19qek9OZTAtVmpoV0YyakJsRXd1anBwRHY3aGhkQWJ5QTIwU0FQR3EyX3RMdGJta3lFYkFVbHUxZ2ZfODdxNGpCcEJMZ2poYnlvaDAzUExYZFBRbDJOeW_SAYQBQVVfeXFMTmFkeWk1STdwVllMQlZUd1NESTkzY1ZKT0VrM3d5aVVoNDVhWHNfanpPTmUwLVZqaFdGMmpCbEV3dWpwcER2N2hoZEFieUEyMFNBUEdxMl90THRibWt5RWJBVWx1MWdmXzg3cTRqQnBCTGdqaGJ5b2gwM1BMWGRQUWwyTnlv?oc=5",
+   "source": "Daily Express",
+   "topic": "sinks",
+   "published": "2026-11-28T10:30:00+00:00",
+   "first_seen": "2026-11-28T14:22:09+00:00",
+   "snippet": "",
+   "source_mode": "gnews",
+   "publisher_url": "https://www.express.co.uk"
+  },
   {
    "id": "https://www.kbbreview.com/88870/news/neolith-secures-new-financial-agreements/",
    "title": "Neolith secures new financial agreements",
@@ -1457,16 +1469,6 @@
    "published": "2026-10-02T15:17:10+00:00",
    "first_seen": "2026-10-08T19:06:52+00:00",
    "snippet": "With a responsibility to look after both retail and merchant customers, Roca Group UK & Ireland has welcomed Craig Shore as a new business development…"
-  },
-  {
-   "id": "https://www.homebuilding.co.uk/rooms/kitchen/plywood-kitchen-worktops/",
-   "title": "Is plywood a practical, cost-effective alternative for kitchen worktops, or just a false economy?",
-   "link": "https://www.homebuilding.co.uk/rooms/kitchen/plywood-kitchen-worktops",
-   "source": "Homebuilding & Renovating",
-   "topic": "sinks",
-   "published": "2026-09-29T05:00:00+00:00",
-   "first_seen": "2026-10-08T19:06:52+00:00",
-   "snippet": "Discover the pros and cons of using plywood as a budget-friendly option for your kitchen worktops"
   }
  ]
 }

@@ -1,7 +1,17 @@
 {
- "modified": "2026-11-30",
+ "modified": "2026-12-02",
  "keep_days": 60,
  "items": [
+  {
+   "id": "https://www.kbbreview.com/88777/indepth/showroom-of-the-month-kitchens-international-loch-leven/",
+   "title": "Showroom of the Month: Kitchens International, Loch Leven",
+   "link": "https://www.kbbreview.com/88777/indepth/showroom-of-the-month-kitchens-international-loch-leven/",
+   "source": "kbbreview",
+   "topic": "kitchens",
+   "published": "2026-12-01T08:00:00+00:00",
+   "first_seen": "2026-12-02T00:02:19+00:00",
+   "snippet": "Taking cues from its surrounding landscape, Kitchens International’s new appointment-only studio combines craftsmanship and contemporary kitchen technology in a relaxed countryside setting"
+  },
   {
    "id": "https://www.kbbreview.com/88806/podcast/insights-2027-colin-patterson-from-hettich/",
    "title": "Insights 2027: Colin Patterson from Hettich",
@@ -1509,16 +1519,6 @@
    "published": "2026-10-03T07:00:00+00:00",
    "first_seen": "2026-10-08T19:06:52+00:00",
    "snippet": "Press releases and announcements supplied directly by KBB brands, suppliers and service providers. Published as received and not produced or edited by the kbbreview editorial…"
-  },
-  {
-   "id": "https://www.kbbreview.com/87791/people/roca-welcomes-new-south-west-bdm/",
-   "title": "Roca welcomes new South West BDM",
-   "link": "https://www.kbbreview.com/87791/people/roca-welcomes-new-south-west-bdm/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-02T15:17:10+00:00",
-   "first_seen": "2026-10-08T19:06:52+00:00",
-   "snippet": "With a responsibility to look after both retail and merchant customers, Roca Group UK & Ireland has welcomed Craig Shore as a new business development…"
   }
  ]
 }

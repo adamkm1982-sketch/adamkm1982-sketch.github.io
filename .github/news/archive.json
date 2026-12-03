@@ -1,7 +1,57 @@
 {
- "modified": "2026-12-02",
+ "modified": "2026-12-03",
  "keep_days": 60,
  "items": [
+  {
+   "id": "https://www.kbbreview.com/88731/podcast/insights-2027-the-retailers-perspective/",
+   "title": "Insights 2027: The retailers perspective",
+   "link": "https://www.kbbreview.com/88731/podcast/insights-2027-the-retailers-perspective/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-02T14:34:25+00:00",
+   "first_seen": "2026-12-03T05:20:08+00:00",
+   "snippet": "Our Insights 2027 series continues with top independent retailers reflecting on an unpredictable 2026 and share how better service, smarter technology, diversification and collaboration are…"
+  },
+  {
+   "id": "https://www.hbdonline.co.uk/news/more-personal-than-ever-kitchen-trends-2027/",
+   "title": "More personal than ever – Kitchen trends 2027",
+   "link": "https://www.hbdonline.co.uk/news/more-personal-than-ever-kitchen-trends-2027/",
+   "source": "Housebuilder & Developer",
+   "topic": "kitchens",
+   "published": "2026-12-02T11:10:04+00:00",
+   "first_seen": "2026-12-03T05:20:08+00:00",
+   "snippet": "Keller Kitchens outlines the interior trends for 2027 which show that personal taste matters more than ever. No single interior style dominates. Rather four trends…"
+  },
+  {
+   "id": "https://www.hbdonline.co.uk/news/why-worktop-specification-is-under-the-spotlight-the-shift-towards-a-transparent-surfaces-industry/",
+   "title": "Why Worktop Specification Is Under the Spotlight: The Shift Towards a Transparent Surfaces Industry",
+   "link": "https://www.hbdonline.co.uk/news/why-worktop-specification-is-under-the-spotlight-the-shift-towards-a-transparent-surfaces-industry/",
+   "source": "Housebuilder & Developer",
+   "topic": "sinks",
+   "published": "2026-12-02T10:54:18+00:00",
+   "first_seen": "2026-12-03T05:20:08+00:00",
+   "snippet": "There seems to suddenly be a great deal of attention on worktop materials and specifications within the housebuilding sector. Why is that? We’re seeing a…"
+  },
+  {
+   "id": "https://www.kbbreview.com/88986/news/eight-in-ten-brits-cant-switch-off-from-housework-samsung-finds/",
+   "title": "Eight-in-ten Brits can’t switch-off from housework, Samsung finds",
+   "link": "https://www.kbbreview.com/88986/news/eight-in-ten-brits-cant-switch-off-from-housework-samsung-finds/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-02T10:05:05+00:00",
+   "first_seen": "2026-12-03T05:20:08+00:00",
+   "snippet": "Eight-in-ten (80%) UK consumers admit that thoughts about household chores and organising follow them into their downtime, according to new research from Samsung."
+  },
+  {
+   "id": "https://www.kbbreview.com/88835/opinion/insights-2027-jo-geddes-were-not-wren-and-thats-a-good-thing/",
+   "title": "Insights 2027 – Jo Geddes: ‘We’re not Wren, and that’s a good thing’",
+   "link": "https://www.kbbreview.com/88835/opinion/insights-2027-jo-geddes-were-not-wren-and-thats-a-good-thing/",
+   "source": "kbbreview",
+   "topic": "kitchens",
+   "published": "2026-12-02T08:20:00+00:00",
+   "first_seen": "2026-12-03T05:20:08+00:00",
+   "snippet": "The future’s never set in stone, but Joanna Geddes believes that success in 2027 will only come from not getting too hung up on things…"
+  },
   {
    "id": "https://www.kbbreview.com/88777/indepth/showroom-of-the-month-kitchens-international-loch-leven/",
    "title": "Showroom of the Month: Kitchens International, Loch Leven",
@@ -1509,16 +1559,6 @@
    "published": "2026-10-05T09:53:46+00:00",
    "first_seen": "2026-10-08T19:06:52+00:00",
    "snippet": "kbbreview Award-winning kitchen retailer Olive & Barr has welcomed Matt Dagworthy as its new managing director."
-  },
-  {
-   "id": "https://www.kbbreview.com/87774/newswire/supplier-newswire-october-3-2026/",
-   "title": "Supplier Newswire: October 3, 2026",
-   "link": "https://www.kbbreview.com/87774/newswire/supplier-newswire-october-3-2026/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-03T07:00:00+00:00",
-   "first_seen": "2026-10-08T19:06:52+00:00",
-   "snippet": "Press releases and announcements supplied directly by KBB brands, suppliers and service providers. Published as received and not produced or edited by the kbbreview editorial…"
   }
  ]
 }

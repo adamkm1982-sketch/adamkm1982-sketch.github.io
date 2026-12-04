@@ -1,7 +1,207 @@
 {
- "modified": "2026-12-03",
+ "modified": "2026-12-04",
  "keep_days": 60,
  "items": [
+  {
+   "id": "https://www.kbbreview.com/88726/podcast/insights-2027-craig-mcintyre-from-franke/",
+   "title": "Insights 2027: Craig McIntyre from Franke",
+   "link": "https://www.kbbreview.com/88726/podcast/insights-2027-craig-mcintyre-from-franke/",
+   "source": "kbbreview",
+   "topic": "sinks",
+   "published": "2026-12-03T16:06:23+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "Franke UK boss Craig McIntyre explains how closer ties with independents and new product plans are shaping his outlook for 2027."
+  },
+  {
+   "id": "https://www.kbbreview.com/89084/news/dansani-to-introduce-mirrors-with-replaceable-led-lights/",
+   "title": "Dansani to introduce mirrors with replaceable LED lights",
+   "link": "https://www.kbbreview.com/89084/news/dansani-to-introduce-mirrors-with-replaceable-led-lights/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-03T12:21:42+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "Dansani is set to bring out its first range of mirrors featuring replaceable LED lighting, which the company hopes will challenge the industry’s \"replace rather…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89069/news/kbbreview-awards-2027-ticket-prices/",
+   "title": "kbbreview Awards tickets held at 2026 prices until Big Ben chimes",
+   "link": "https://www.kbbreview.com/89069/news/kbbreview-awards-2027-ticket-prices/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-03T11:28:29+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "The clock is ticking but there’s still time to secure your seats at the kbbreview Retail & Design Awards 2027 at this year’s prices …"
+  },
+  {
+   "id": "https://www.kbbreview.com/89074/people/frontline-welcomes-new-asm-for-yorkshire-and-nottingham/",
+   "title": "Frontline welcomes new ASM for Yorkshire and Nottingham",
+   "link": "https://www.kbbreview.com/89074/people/frontline-welcomes-new-asm-for-yorkshire-and-nottingham/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-03T11:19:32+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "Frontline Bathrooms has appointed Adam Bingham as area sales manager for Yorkshire and Nottingham, bringing more than 34 years of industry experience to its sales…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89071/people/trublue-welcomes-new-starter-daisy-johnson/",
+   "title": "TruBlue welcomes new starter Daisy Johnson",
+   "link": "https://www.kbbreview.com/89071/people/trublue-welcomes-new-starter-daisy-johnson/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-03T11:09:01+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "Software platform TruBlue has appointed Daisy Johnson to its sales team, bringing with her a wealth of experience in kitchen design and sales."
+  },
+  {
+   "id": "https://www.kbbreview.com/89063/news/bifis-wff-worktop-installer-registration-scheme/",
+   "title": "BIFIS and WFF join forces on worktop installer registration scheme",
+   "link": "https://www.kbbreview.com/89063/news/bifis-wff-worktop-installer-registration-scheme/",
+   "source": "kbbreview",
+   "topic": "sinks",
+   "published": "2026-12-03T09:29:00+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "BIFIS and the Worktop Fabricators Federation have announced a collaboration to establish a register of competent and compliant worktop installers and templaters, with a focus…"
+  },
+  {
+   "id": "https://www.kbbreview.com/88838/indepth/stuart-dance-for-me-service-is-the-most-important-thing/",
+   "title": "Stuart Dance: ‘For me, service is the most important thing’",
+   "link": "https://www.kbbreview.com/88838/indepth/stuart-dance-for-me-service-is-the-most-important-thing/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-03T08:00:00+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "Having just opened the doors to the latest next125 Concept Store, as well as being in the middle of a wider UK rollout for Impuls…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89054/products/new-in-bathrooms/sonas-bathrooms-lumiere/",
+   "title": "SONAS Bathrooms LUMIERE",
+   "link": "https://www.kbbreview.com/89054/products/new-in-bathrooms/sonas-bathrooms-lumiere/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-03T08:00:00+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "Fluted glass drawer fronts and integrated drawer lighting are the standout features of LUMIERE, the latest furniture addition to the REED Collection from SONAS Bathrooms."
+  },
+  {
+   "id": "https://www.kbbreview.com/89023/products/new-in-kitchens/franke-mythos-2gether-slide-hob-extractor/",
+   "title": "Franke Mythos 2gether Slide hob extractor",
+   "link": "https://www.kbbreview.com/89023/products/new-in-kitchens/franke-mythos-2gether-slide-hob-extractor/",
+   "source": "kbbreview",
+   "topic": "sinks",
+   "published": "2026-12-03T07:59:00+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "Franke has recently launched the premium Mythos 2gether Slide hob extractor, which it says has a patented one-of-a-kind automatic vent opening."
+  },
+  {
+   "id": "https://www.kbbreview.com/89052/products/new-in-bathrooms/merlyn-arysto-stone-shower-tray/",
+   "title": "Merlyn ARYSTO Stone shower tray",
+   "link": "https://www.kbbreview.com/89052/products/new-in-bathrooms/merlyn-arysto-stone-shower-tray/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-03T07:58:00+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "Showering brand Merlyn has recently introduced the ARYSTO Stone shower tray to its luxury range, which it says fuses nature, wellness and sensory elements."
+  },
+  {
+   "id": "https://www.kbbreview.com/89021/products/new-in-kitchens/nolte-somethings-cooking-colours/",
+   "title": "Nolte ‘Something’s Cooking’ colours",
+   "link": "https://www.kbbreview.com/89021/products/new-in-kitchens/nolte-somethings-cooking-colours/",
+   "source": "kbbreview",
+   "topic": "kitchens",
+   "published": "2026-12-03T07:57:00+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "Part of its 2027 “Something’s Cooking” collection, Nolte Küchen has introduced four new food-inspired colourways and a new range, with the collection created to tap…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89050/products/new-in-bathrooms/axor-archivio/",
+   "title": "Axor Archivio",
+   "link": "https://www.kbbreview.com/89050/products/new-in-bathrooms/axor-archivio/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-03T07:56:00+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "Designed in collaboration with renowned studio Barber Osgerby, Axor recently presented its new Archivio collection, which is available with either distinctive bloom-like cross handles or…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89019/products/new-in-kitchens/caple-c7895g-hob/",
+   "title": "Caple C7895G hob",
+   "link": "https://www.kbbreview.com/89019/products/new-in-kitchens/caple-c7895g-hob/",
+   "source": "kbbreview",
+   "topic": "sinks",
+   "published": "2026-12-03T07:55:00+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "Caple has announced its new 87cm Gas-on-Glass Hob, a black glass model featuring five burners, including a side-positioned triple-ring wok burner."
+  },
+  {
+   "id": "https://www.kbbreview.com/89048/products/new-in-bathrooms/dornbracht-cleanline-50-shower-channel/",
+   "title": "Dornbracht CleanLine 50 shower channel",
+   "link": "https://www.kbbreview.com/89048/products/new-in-bathrooms/dornbracht-cleanline-50-shower-channel/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-03T07:54:00+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "Dornbracht is integrating a Geberit shower channel into its range."
+  },
+  {
+   "id": "https://www.kbbreview.com/89017/products/new-in-kitchens/hisense-puresmart-duo/",
+   "title": "Hisense PureSmart Duo",
+   "link": "https://www.kbbreview.com/89017/products/new-in-kitchens/hisense-puresmart-duo/",
+   "source": "kbbreview",
+   "topic": "kitchens",
+   "published": "2026-12-03T07:53:00+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "Hisense has added to its refrigeration range with the new PureSmart Duo Series, which features a smart screen that provides access to controls, recipes and…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89046/products/new-in-bathrooms/flair-verve-pro-8-bathscreens/",
+   "title": "Flair Verve PRO 8 bathscreens",
+   "link": "https://www.kbbreview.com/89046/products/new-in-bathrooms/flair-verve-pro-8-bathscreens/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-03T07:52:00+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "Flair Showers has added a new range of single panel square-edged rotating 8mm bathscreens to its Flair PRO range."
+  },
+  {
+   "id": "https://www.kbbreview.com/89015/products/new-in-kitchens/zip-water-new-finishes/",
+   "title": "Zip Water new finishes",
+   "link": "https://www.kbbreview.com/89015/products/new-in-kitchens/zip-water-new-finishes/",
+   "source": "kbbreview",
+   "topic": "sinks",
+   "published": "2026-12-03T07:51:00+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "Multifunctional tap brand Zip Water has expanded the finishes available for its HydroTap."
+  },
+  {
+   "id": "https://www.kbbreview.com/89044/products/new-in-bathrooms/tece-new-tecesolid-shades/",
+   "title": "TECE: New TECEsolid shades",
+   "link": "https://www.kbbreview.com/89044/products/new-in-bathrooms/tece-new-tecesolid-shades/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-03T07:50:00+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "TECE has expanded its TECEsolid flush plate range to include four new finishes: Brushed Brass (pictured), Brushed Bronze, Brushed Warm Nickel and Brushed Graphite."
+  },
+  {
+   "id": "https://www.kbbreview.com/89012/products/new-in-kitchens/furnipart-sirocco-tones/",
+   "title": "Furnipart Sirocco Tones",
+   "link": "https://www.kbbreview.com/89012/products/new-in-kitchens/furnipart-sirocco-tones/",
+   "source": "kbbreview",
+   "topic": "kitchens",
+   "published": "2026-12-03T07:49:00+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "In a departure from its recent more Danish-inspired ranges, hardware brand Furnipart has recently released Sirocco Tones, four new matt finishes inspired by southern Europe…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89010/products/new-in-kitchens/rangemaster-forge/",
+   "title": "Rangemaster Forge",
+   "link": "https://www.kbbreview.com/89010/products/new-in-kitchens/rangemaster-forge/",
+   "source": "kbbreview",
+   "topic": "sinks",
+   "published": "2026-12-03T07:47:00+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "Rangemaster has unveiled its new Forge Hammered Belfast sink, which features a hammered apron front inspired by traditional copper sinks."
+  },
   {
    "id": "https://www.kbbreview.com/88731/podcast/insights-2027-the-retailers-perspective/",
    "title": "Insights 2027: The retailers perspective",
@@ -111,6 +311,18 @@
    "published": "2026-11-30T08:00:00+00:00",
    "first_seen": "2026-11-30T17:10:39+00:00",
    "snippet": "The Alfa Tiles UK sales manager & designer – and this year's reigning kbbreview Bathroom Designer of the Year (over £30k) – reveals what he…"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcFIwQVBMWWpMS2lrVzZsMHRYNFByeEZEMmhuVWV2QkV4dm5rakxZUy1DYkVrWnRmQ0QtRmNwX0w1aUhsZDgwcDhNR05xYXdMUktFUldzMnphWXpQaldOTWowbndqaWV4c0JMUEN2REx1ajRjTGtDVmw2UnFNb01mdmpqUFJoRzdyNWR3bVk1RzF5aWE3c0E/?oc=5",
+   "title": "Best drain unblockers for kitchen sinks, showers and baths",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcFIwQVBMWWpMS2lrVzZsMHRYNFByeEZEMmhuVWV2QkV4dm5rakxZUy1DYkVrWnRmQ0QtRmNwX0w1aUhsZDgwcDhNR05xYXdMUktFUldzMnphWXpQaldOTWowbndqaWV4c0JMUEN2REx1ajRjTGtDVmw2UnFNb01mdmpqUFJoRzdyNWR3bVk1RzF5aWE3c0E?oc=5",
+   "source": "Which?",
+   "topic": "sinks",
+   "published": "2026-11-29T08:00:00+00:00",
+   "first_seen": "2026-12-04T06:10:13+00:00",
+   "snippet": "",
+   "source_mode": "gnews",
+   "publisher_url": "https://www.which.co.uk"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYWR5aTVJN3BWWUxCVlR3U0RJOTNjVkpPRWszd3lpVWg0NWFYc19qek9OZTAtVmpoV0YyakJsRXd1anBwRHY3aGhkQWJ5QTIwU0FQR3EyX3RMdGJta3lFYkFVbHUxZ2ZfODdxNGpCcEJMZ2poYnlvaDAzUExYZFBRbDJOeW_SAYQBQVVfeXFMTmFkeWk1STdwVllMQlZUd1NESTkzY1ZKT0VrM3d5aVVoNDVhWHNfanpPTmUwLVZqaFdGMmpCbEV3dWpwcER2N2hoZEFieUEyMFNBUEdxMl90THRibWt5RWJBVWx1MWdmXzg3cTRqQnBCTGdqaGJ5b2gwM1BMWGRQUWwyTnlv/?oc=5",

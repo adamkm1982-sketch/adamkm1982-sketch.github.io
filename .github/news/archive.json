@@ -1,7 +1,37 @@
 {
- "modified": "2026-12-04",
+ "modified": "2026-12-05",
  "keep_days": 60,
  "items": [
+  {
+   "id": "https://www.kbbreview.com/89109/newswire/supplier-newswire-december-5-2026/",
+   "title": "Supplier Newswire: December 5, 2026",
+   "link": "https://www.kbbreview.com/89109/newswire/supplier-newswire-december-5-2026/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-05T08:00:00+00:00",
+   "first_seen": "2026-12-05T14:32:24+00:00",
+   "snippet": "Press releases supplied directly by KBB brands, organisations and service providers. Published as received and not produced or edited by the kbbreview editorial team."
+  },
+  {
+   "id": "https://www.kbbreview.com/89112/news/steve-scogings-to-step-down-as-cih-chair-in-two-years/",
+   "title": "Steve Scogings to step down as CIH chair in two years",
+   "link": "https://www.kbbreview.com/89112/news/steve-scogings-to-step-down-as-cih-chair-in-two-years/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-04T15:58:26+00:00",
+   "first_seen": "2026-12-05T14:32:24+00:00",
+   "snippet": "Steve Scogings, chair of electrical buying group CIH, has announced that his current two-year term in the role will be his last."
+  },
+  {
+   "id": "https://www.kbbreview.com/88803/podcast/insights-2027-toby-russell-from-blum/",
+   "title": "Insights 2027: Toby Russell from Blum",
+   "link": "https://www.kbbreview.com/88803/podcast/insights-2027-toby-russell-from-blum/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-04T07:52:15+00:00",
+   "first_seen": "2026-12-05T14:32:24+00:00",
+   "snippet": "Blum UK’s Toby Russell reflects on a turbulent 2026 and shares why stronger customer relationships, better service and investment now are central to his outlook…"
+  },
   {
    "id": "https://www.kbbreview.com/88726/podcast/insights-2027-craig-mcintyre-from-franke/",
    "title": "Insights 2027: Craig McIntyre from Franke",
@@ -1731,46 +1761,6 @@
    "published": "2026-10-06T15:02:36+00:00",
    "first_seen": "2026-10-08T19:06:52+00:00",
    "snippet": "One year on from the opening of its first high street showroom, kbbreview Award nominated retailer Grappenhall Kitchen Company is set to host a first…"
-  },
-  {
-   "id": "https://www.kbbreview.com/87882/people/new-boss-for-sanbra-groups-showering-division/",
-   "title": "New boss for Sanbra Group’s Showering Division",
-   "link": "https://www.kbbreview.com/87882/people/new-boss-for-sanbra-groups-showering-division/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-06T13:33:02+00:00",
-   "first_seen": "2026-10-08T19:06:52+00:00",
-   "snippet": "Niall Murphy has been appointed as divisional managing director of Sanbra Group’s Showering Division, which includes the Flair, Majestic, Shower Lab and St James England…"
-  },
-  {
-   "id": "https://www.kbbreview.com/87845/indepth/the-kbbreview-interview-paul-crow-ripples-md/",
-   "title": "The kbbreview Interview: Paul Crow, Ripples MD",
-   "link": "https://www.kbbreview.com/87845/indepth/the-kbbreview-interview-paul-crow-ripples-md/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-06T07:00:00+00:00",
-   "first_seen": "2026-10-08T19:06:52+00:00",
-   "snippet": "Ripples has significantly grown its showroom network in the last five years despite one of the toughest markets in memory. Is it because franchising is…"
-  },
-  {
-   "id": "https://www.kbbreview.com/87858/news/methven-vows-to-double-down-on-water-saving-innovations/",
-   "title": "Methven vows to double down on water-saving innovations",
-   "link": "https://www.kbbreview.com/87858/news/methven-vows-to-double-down-on-water-saving-innovations/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-05T14:35:42+00:00",
-   "first_seen": "2026-10-08T19:06:52+00:00",
-   "snippet": "Methven is marking its 140th anniversary by renewing its focus on water-saving technology, with drought conditions continuing to increase pressure on the UK’s water use."
-  },
-  {
-   "id": "https://www.kbbreview.com/87838/news/olive-barr-announces-new-managing-director/",
-   "title": "Olive & Barr announces new managing director",
-   "link": "https://www.kbbreview.com/87838/news/olive-barr-announces-new-managing-director/",
-   "source": "kbbreview",
-   "topic": "kitchens",
-   "published": "2026-10-05T09:53:46+00:00",
-   "first_seen": "2026-10-08T19:06:52+00:00",
-   "snippet": "kbbreview Award-winning kitchen retailer Olive & Barr has welcomed Matt Dagworthy as its new managing director."
   }
  ]
 }

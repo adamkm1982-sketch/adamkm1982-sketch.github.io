@@ -1,5 +1,5 @@
 {
- "modified": "2026-12-05",
+ "modified": "2026-12-06",
  "keep_days": 60,
  "items": [
   {
@@ -1721,46 +1721,6 @@
    "published": "2026-10-08T02:00:00+00:00",
    "first_seen": "2026-10-08T19:11:11+00:00",
    "snippet": "In the coming year, homeowners are branching out into greens in the bathroom, but the musician did it at Graceland decades before it was cool"
-  },
-  {
-   "id": "https://www.kbbreview.com/87912/news/grid-thirteen-donates-two-family-spaces-to-overgate-hospice/",
-   "title": "Grid Thirteen donates two family spaces to Overgate Hospice",
-   "link": "https://www.kbbreview.com/87912/news/grid-thirteen-donates-two-family-spaces-to-overgate-hospice/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-07T14:28:24+00:00",
-   "first_seen": "2026-10-08T19:06:52+00:00",
-   "snippet": "Leeds-based design studio Grid Thirteen has designed and installed two new family living spaces completely free of charge, as part of Overgate Hospice’s Big Build…"
-  },
-  {
-   "id": "https://www.kbbreview.com/87904/news/wren-signage-branded-visual-clutter-by-local-council/",
-   "title": "Wren signage branded ‘visual clutter’ by local council",
-   "link": "https://www.kbbreview.com/87904/news/wren-signage-branded-visual-clutter-by-local-council/",
-   "source": "kbbreview",
-   "topic": "kitchens",
-   "published": "2026-10-07T13:15:57+00:00",
-   "first_seen": "2026-10-08T19:06:52+00:00",
-   "snippet": "Wren Kitchens is in hot water with a local council, after councillors declared the many showroom signs at its Perth store are “visual clutter” that…"
-  },
-  {
-   "id": "https://www.kbbreview.com/87894/indepth/showroom-of-the-month-the-weald-kitchen-company/",
-   "title": "Showroom of the Month: The Weald Kitchen Company",
-   "link": "https://www.kbbreview.com/87894/indepth/showroom-of-the-month-the-weald-kitchen-company/",
-   "source": "kbbreview",
-   "topic": "kitchens",
-   "published": "2026-10-07T11:46:19+00:00",
-   "first_seen": "2026-10-08T19:06:52+00:00",
-   "snippet": "Brothers Tom and Chris Green, co-owners of The Weald Kitchen Company, have created a characterful two-floor showroom in a 15th-century country barn in West Farleigh…"
-  },
-  {
-   "id": "https://www.kbbreview.com/87886/news/grappenhall-to-celebrate-first-showroom-anniversary/",
-   "title": "Grappenhall to celebrate first showroom anniversary",
-   "link": "https://www.kbbreview.com/87886/news/grappenhall-to-celebrate-first-showroom-anniversary/",
-   "source": "kbbreview",
-   "topic": "kitchens",
-   "published": "2026-10-06T15:02:36+00:00",
-   "first_seen": "2026-10-08T19:06:52+00:00",
-   "snippet": "One year on from the opening of its first high street showroom, kbbreview Award nominated retailer Grappenhall Kitchen Company is set to host a first…"
   }
  ]
 }

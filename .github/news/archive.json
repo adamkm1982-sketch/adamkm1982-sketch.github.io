@@ -1,7 +1,57 @@
 {
- "modified": "2026-12-07",
+ "modified": "2026-12-08",
  "keep_days": 60,
  "items": [
+  {
+   "id": "https://www.kbbreview.com/89145/news/kbbreview-awards-2027-finalists-announcement/",
+   "title": "kbbreview Awards 2027 finalists set to be revealed",
+   "link": "https://www.kbbreview.com/89145/news/kbbreview-awards-2027-finalists-announcement/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-08T13:27:33+00:00",
+   "first_seen": "2026-12-08T16:55:42+00:00",
+   "snippet": "The wait is almost over for entrants to the kbbreview Retail & Design Awards 2027, with the finalists set to be announced in a special…"
+  },
+  {
+   "id": "https://www.kbbreview.com/88747/podcast/what-next-for-benchmarx/",
+   "title": "What next for Benchmarx?",
+   "link": "https://www.kbbreview.com/88747/podcast/what-next-for-benchmarx/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-08T11:44:17+00:00",
+   "first_seen": "2026-12-08T16:55:42+00:00",
+   "snippet": "Benchmarx managing director Rosie Wise explains how she plans to win over builders who already buy from Howdens and how Benchmarx works with homeowners and…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89146/news/victorian-plumbing-sets-its-sights-on-kitchens/",
+   "title": "Victorian Plumbing sets its sights on kitchens",
+   "link": "https://www.kbbreview.com/89146/news/victorian-plumbing-sets-its-sights-on-kitchens/",
+   "source": "kbbreview",
+   "topic": "kitchens",
+   "published": "2026-12-08T11:24:30+00:00",
+   "first_seen": "2026-12-08T16:55:42+00:00",
+   "snippet": "Victorian Plumbing has set out plans to expand further into kitchens as part of a broader strategy to become \"the UK’s leading online destination for…"
+  },
+  {
+   "id": "https://www.idealhome.co.uk/house-manual/floorcare/shark-razorvac-cordless-handheld-vacuum-review/",
+   "title": "Shark’s new, ultra-lightweight handheld vacuum has earned itself a permanent spot on my kitchen worktop",
+   "link": "https://www.idealhome.co.uk/house-manual/floorcare/shark-razorvac-cordless-handheld-vacuum-review",
+   "source": "Ideal Home",
+   "topic": "sinks",
+   "published": "2026-12-08T11:00:00+00:00",
+   "first_seen": "2026-12-08T16:55:42+00:00",
+   "snippet": "It’s ideal for quick Christmas clean-ups"
+  },
+  {
+   "id": "https://www.kbbreview.com/89138/opinion/insights-2027-shehryar-khan-were-building-a-plan-for-a-cautious-market/",
+   "title": "Insights 2027 – Shehryar Khan: ‘We’re building a plan for a cautious market",
+   "link": "https://www.kbbreview.com/89138/opinion/insights-2027-shehryar-khan-were-building-a-plan-for-a-cautious-market/",
+   "source": "kbbreview",
+   "topic": "kitchens",
+   "published": "2026-12-08T08:00:00+00:00",
+   "first_seen": "2026-12-08T16:55:42+00:00",
+   "snippet": "Shehryar Khan from Sheraton Interiors has spent a lot of 2026 tinkering with AI to grow his business, and thinks that will only become more…"
+  },
   {
    "id": "https://www.kbbreview.com/89135/news/bora-finishes-building-new-german-manufacturing-site/",
    "title": "Bora finishes building new German manufacturing site",

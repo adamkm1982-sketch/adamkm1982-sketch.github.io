@@ -1,7 +1,67 @@
 {
- "modified": "2026-12-08",
+ "modified": "2026-12-09",
  "keep_days": 60,
  "items": [
+  {
+   "id": "https://www.kbbreview.com/89202/news/shock-as-cduk-ceases-trading/",
+   "title": "BREAKING: Shock as CDUK ceases trading",
+   "link": "https://www.kbbreview.com/89202/news/shock-as-cduk-ceases-trading/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-09T15:29:34+00:00",
+   "first_seen": "2026-12-09T19:09:30+00:00",
+   "snippet": "After days of industry speculation, kbbreview has confirmed that surface specialist CDUK has ceased training after nearly 50 years."
+  },
+  {
+   "id": "https://www.kbbreview.com/89197/news/hettich-and-rothley-announce-new-collaboration/",
+   "title": "Hettich and Rothley announce new collaboration",
+   "link": "https://www.kbbreview.com/89197/news/hettich-and-rothley-announce-new-collaboration/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-09T15:16:26+00:00",
+   "first_seen": "2026-12-09T19:09:30+00:00",
+   "snippet": "Hettich UK and Rothley have agreed to a new commercial collaboration, which both brands say will strengthen their market offering and increase access to product…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89176/news/benchmarx-boss-reveals-plans-to-win-market-share-from-howdens/",
+   "title": "Benchmarx boss reveals plans to win market share from Howdens",
+   "link": "https://www.kbbreview.com/89176/news/benchmarx-boss-reveals-plans-to-win-market-share-from-howdens/",
+   "source": "kbbreview",
+   "topic": "kitchens",
+   "published": "2026-12-09T13:15:18+00:00",
+   "first_seen": "2026-12-09T19:09:30+00:00",
+   "snippet": "Rosie Wise has laid out ambitious plans to refit many Travis Perkins sites with new Benchmarx kitchen showrooms, in a bid gain market share from…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89170/news/nhs-estates-funding-surface-specification/",
+   "title": "NHS trusts urged to consider surface specification in £1.5bn estates investment",
+   "link": "https://www.kbbreview.com/89170/news/nhs-estates-funding-surface-specification/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-09T12:32:17+00:00",
+   "first_seen": "2026-12-09T19:09:30+00:00",
+   "snippet": "Wilsonart UK has urged NHS trusts to consider material specification as part of the Government’s £1.5bn investment in hospital buildings and healthcare facilities."
+  },
+  {
+   "id": "https://www.kbbreview.com/89165/news/bifis-boss-damian-walters-granted-freedom-of-the-city-of-london/",
+   "title": "BIFIS boss Damian Walters granted Freedom of the City of London",
+   "link": "https://www.kbbreview.com/89165/news/bifis-boss-damian-walters-granted-freedom-of-the-city-of-london/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-09T12:18:04+00:00",
+   "first_seen": "2026-12-09T19:09:30+00:00",
+   "snippet": "BIFIS chief executive Damian Walters has received the Freedom of the City of London and been admitted as a Liveryman of the Worshipful Company of…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89159/news/paula-rosa-manhattan-acquired-by-jjo-owner/",
+   "title": "Paula Rosa Manhattan acquired by JJO owner",
+   "link": "https://www.kbbreview.com/89159/news/paula-rosa-manhattan-acquired-by-jjo-owner/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-09T10:12:29+00:00",
+   "first_seen": "2026-12-09T19:09:30+00:00",
+   "snippet": "KBB manufacturer Paula Rosa Manhattan (PRM) has been acquired by investment firm 4D Capital Partners LLP, the same company which also snapped up JJO in…"
+  },
   {
    "id": "https://www.kbbreview.com/89145/news/kbbreview-awards-2027-finalists-announcement/",
    "title": "kbbreview Awards 2027 finalists set to be revealed",
@@ -1771,16 +1831,6 @@
    "published": "2026-10-12T07:00:00+00:00",
    "first_seen": "2026-10-12T08:37:17+00:00",
    "snippet": "Our regular round-up of projects designed by kbbreview readers. This month, we bring you a kitchen complete with bespoke curved cabinetry, and another design that…"
-  },
-  {
-   "id": "https://www.kbbreview.com/87927/newswire/supplier-newswire-october-10-2026/",
-   "title": "Supplier Newswire: October 10, 2026",
-   "link": "https://www.kbbreview.com/87927/newswire/supplier-newswire-october-10-2026/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-10T07:00:00+00:00",
-   "first_seen": "2026-10-10T11:15:36+00:00",
-   "snippet": "Press releases and announcements supplied directly by KBB brands, suppliers and service providers. Published as received and not produced or edited by the kbbreview editorial…"
   }
  ]
 }

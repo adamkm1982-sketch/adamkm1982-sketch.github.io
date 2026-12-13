@@ -1,5 +1,5 @@
 {
- "modified": "2026-12-12",
+ "modified": "2026-12-13",
  "keep_days": 60,
  "items": [
   {
@@ -1701,86 +1701,6 @@
    "published": "2026-10-15T09:08:14+00:00",
    "first_seen": "2026-10-15T10:06:51+00:00",
    "snippet": "After a difficult start, Church Farm Kitchens finally has the momentum founders Charlie and Alex Braidwood have been waiting for. But being busy has brought…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88161/products/new-in-kitchens/hisense-kitchenfit-multidoor-french-door/",
-   "title": "Hisense KitchenFit Multidoor French Door",
-   "link": "https://www.kbbreview.com/88161/products/new-in-kitchens/hisense-kitchenfit-multidoor-french-door/",
-   "source": "kbbreview",
-   "topic": "kitchens",
-   "published": "2026-10-14T14:33:00+00:00",
-   "first_seen": "2026-10-15T10:06:51+00:00",
-   "snippet": "Appliance brand Hisense has added a brand new multidoor French Door model to its KitchenFit range of refrigerators, which the company says combines streamlined design…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88157/products/new-in-bathrooms/villeroy-boch-antao-earth/",
-   "title": "Villeroy & Boch – Antao Earth",
-   "link": "https://www.kbbreview.com/88157/products/new-in-bathrooms/villeroy-boch-antao-earth/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-14T14:32:00+00:00",
-   "first_seen": "2026-10-15T10:06:51+00:00",
-   "snippet": "Designed in partnership with Cologne-based studio KASCHKASCH, Villeroy & Boch has expanded its Antao collection with Antao Earth, a new range of statement surface-mounted washbasins…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88153/products/new-in-kitchens/rangemaster-arina/",
-   "title": "Rangemaster Arina",
-   "link": "https://www.kbbreview.com/88153/products/new-in-kitchens/rangemaster-arina/",
-   "source": "kbbreview",
-   "topic": "sinks",
-   "published": "2026-10-14T14:31:00+00:00",
-   "first_seen": "2026-10-15T10:06:51+00:00",
-   "snippet": "Introduced as an “elegantly crafted European-influenced” appliance, Rangemaster has recently released its Arina range cooker, which is exclusively available through kitchen specialists."
-  },
-  {
-   "id": "https://www.kbbreview.com/88149/products/new-in-bathrooms/kinedo-artemis/",
-   "title": "Kinedo Artemis",
-   "link": "https://www.kbbreview.com/88149/products/new-in-bathrooms/kinedo-artemis/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-14T14:30:00+00:00",
-   "first_seen": "2026-10-15T10:06:51+00:00",
-   "snippet": "Designed specifically for compact living spaces such as mobile homes, caravans and holiday lodges, Saniflo's Kinedo brand has recently launched its new Artemis shower cubicle…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88144/news/bathroom-association-announces-thirty-under-thirty-winners-for-2026/",
-   "title": "Bathroom Association announces Thirty-under-Thirty winners for 2026",
-   "link": "https://www.kbbreview.com/88144/news/bathroom-association-announces-thirty-under-thirty-winners-for-2026/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-14T13:46:44+00:00",
-   "first_seen": "2026-10-15T10:06:51+00:00",
-   "snippet": "The Bathroom Association has named the 30 winners of its Thirty-under-Thirty Awards 2026, recognising young professionals from across the bathroom sector, including kbbreview News and…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88136/news/frontline-names-cuba-distribution-as-partner-for-ireland/",
-   "title": "Frontline names Cuba Distribution as partner for Ireland",
-   "link": "https://www.kbbreview.com/88136/news/frontline-names-cuba-distribution-as-partner-for-ireland/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-14T12:50:56+00:00",
-   "first_seen": "2026-10-15T10:06:51+00:00",
-   "snippet": "Frontline has appointed Cuba Distribution as its exclusive distribution partner for NI and the ROI, saying post-Brexit conditions have made securing the right partner “particularly…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88117/news/weve-got-the-tools-to-fix-skills-gap-rallies-ba-panel/",
-   "title": "‘We’ve got the tools to fix skills gap,’ rallies BA panel",
-   "link": "https://www.kbbreview.com/88117/news/weve-got-the-tools-to-fix-skills-gap-rallies-ba-panel/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-14T09:22:27+00:00",
-   "first_seen": "2026-10-14T10:21:15+00:00",
-   "snippet": "Panellists at this year’s Connect Conference explored a range of solutions to fix the ever-present industry skills gap, saying the problem was creating “an artificial…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88024/opinion/forget-cowboys-show-consumers-what-good-really-looks-like/",
-   "title": "Mark Conacher: Forget cowboys, show consumers what good really looks like",
-   "link": "https://www.kbbreview.com/88024/opinion/forget-cowboys-show-consumers-what-good-really-looks-like/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-14T07:00:00+00:00",
-   "first_seen": "2026-10-14T10:21:15+00:00",
-   "snippet": "Welcoming the government's new cowboy-busting measures, Mark Conacher thinks we should use this as an opportunity to show consumers what professionalism really looks like"
   }
  ]
 }

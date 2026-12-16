@@ -3,6 +3,66 @@
  "keep_days": 60,
  "items": [
   {
+   "id": "https://www.kbbreview.com/89333/news/olive-barr-to-launch-lower-priced-kitchen-to-take-on-nationals/",
+   "title": "Olive & Barr to launch lower-priced kitchen to take on nationals",
+   "link": "https://www.kbbreview.com/89333/news/olive-barr-to-launch-lower-priced-kitchen-to-take-on-nationals/",
+   "source": "kbbreview",
+   "topic": "kitchens",
+   "published": "2026-12-16T12:44:01+00:00",
+   "first_seen": "2026-12-16T16:09:06+00:00",
+   "snippet": "Olive & Barr is launching a new, more competitively priced kitchen collection, which founder Al Bruce says is aimed at challenging the offering from the…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89328/news/easy-bathrooms-launches-big-christmas-bath-fill-up-scheme/",
+   "title": "Easy Bathrooms launches Big Christmas Bath Fill-Up scheme",
+   "link": "https://www.kbbreview.com/89328/news/easy-bathrooms-launches-big-christmas-bath-fill-up-scheme/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-16T12:15:44+00:00",
+   "first_seen": "2026-12-16T16:09:06+00:00",
+   "snippet": "Easy Bathrooms is calling on local communities to support its festive Big Christmas Bath Fill-Up campaign, aiming to collect toiletries and food across 160 participating…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89324/news/aga-and-la-cornue-open-new-showroom-at-divertimenti/",
+   "title": "Aga and La Cornue open new showroom at Divertimenti",
+   "link": "https://www.kbbreview.com/89324/news/aga-and-la-cornue-open-new-showroom-at-divertimenti/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-16T11:49:36+00:00",
+   "first_seen": "2026-12-16T16:09:06+00:00",
+   "snippet": "Aga and La Cornue have opened a new showroom at Divertimenti in Knightsbridge, bringing the two premium cooker brands together at the established culinary destination."
+  },
+  {
+   "id": "https://www.kbbreview.com/89251/indepth/what-were-2026s-most-read-in-depth-features-on-kbbreview/",
+   "title": "What were 2026’s most read in-depth features on kbbreview?",
+   "link": "https://www.kbbreview.com/89251/indepth/what-were-2026s-most-read-in-depth-features-on-kbbreview/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-16T08:00:00+00:00",
+   "first_seen": "2026-12-16T16:09:06+00:00",
+   "snippet": "The end of 2026 is fast approaching, so we're revealing which interviews, analyses and special reports generated the most interest on kbbreview this year."
+  },
+  {
+   "id": "https://www.homebuilding.co.uk/rooms/kitchen/things-i-wish-i-knew-before-installing-a-boiling-water-tap/",
+   "title": "The 5 things I've learned since installing my instant boiling water tap – it hasn't all been plain sailing",
+   "link": "https://www.homebuilding.co.uk/rooms/kitchen/things-i-wish-i-knew-before-installing-a-boiling-water-tap",
+   "source": "Homebuilding & Renovating",
+   "topic": "sinks",
+   "published": "2026-12-16T08:00:00+00:00",
+   "first_seen": "2026-12-16T16:09:06+00:00",
+   "snippet": "Don't get me wrong, now I've got instant boiling water on tap I wouldn't be without it – but there were a few teething problems…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89185/indepth/jay-osgerby-smart-tech-oh-its-total-bullsht/",
+   "title": "Jay Osgerby: ‘Smart tech? Oh, it’s total bullsh*t’",
+   "link": "https://www.kbbreview.com/89185/indepth/jay-osgerby-smart-tech-oh-its-total-bullsht/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-16T08:00:00+00:00",
+   "first_seen": "2026-12-16T16:09:06+00:00",
+   "snippet": "Having recently collaborated with Axor on its Archivio range, luminary designer Jay Osgerby believes the people yearn for a return to the more analogue days…"
+  },
+  {
    "id": "https://www.kbbreview.com/89305/people/coram-appoints-new-head-of-marketing/",
    "title": "Coram appoints new head of marketing",
    "link": "https://www.kbbreview.com/89305/people/coram-appoints-new-head-of-marketing/",
@@ -1741,16 +1801,6 @@
    "published": "2026-10-18T13:00:00+00:00",
    "first_seen": "2026-10-19T08:48:08+00:00",
    "snippet": "Just when we thought Ninja had done it all…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88201/newswire/supplier-newswire-october-10-2026-2/",
-   "title": "Supplier Newswire: October 17, 2026",
-   "link": "https://www.kbbreview.com/88201/newswire/supplier-newswire-october-10-2026-2/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-17T07:00:00+00:00",
-   "first_seen": "2026-10-17T09:30:20+00:00",
-   "snippet": "Press releases and announcements supplied directly by KBB brands, suppliers and service providers. Published as received and not produced or edited by the kbbreview editorial…"
   }
  ]
 }

@@ -1,7 +1,57 @@
 {
- "modified": "2026-12-14",
+ "modified": "2026-12-16",
  "keep_days": 60,
  "items": [
+  {
+   "id": "https://www.kbbreview.com/89305/people/coram-appoints-new-head-of-marketing/",
+   "title": "Coram appoints new head of marketing",
+   "link": "https://www.kbbreview.com/89305/people/coram-appoints-new-head-of-marketing/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-15T15:46:17+00:00",
+   "first_seen": "2026-12-16T01:24:02+00:00",
+   "snippet": "After originally joining the company on a consultancy basis, Anastasia Nikolic has been appointed as head of marketing at bathroom specialist Coram UK."
+  },
+  {
+   "id": "https://www.kbbreview.com/89302/people/new-commercial-director-at-abode/",
+   "title": "New commercial director at Abode",
+   "link": "https://www.kbbreview.com/89302/people/new-commercial-director-at-abode/",
+   "source": "kbbreview",
+   "topic": "sinks",
+   "published": "2026-12-15T15:29:14+00:00",
+   "first_seen": "2026-12-16T01:24:02+00:00",
+   "snippet": "British brand Abode has welcomed Louise Carpenter as its new commercial director, who brings more than 20 years of expertise in the sinks, taps and…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89261/news/exclusive-kbbreview-awards-2027-finalists-revealed/",
+   "title": "EXCLUSIVE: kbbreview Awards 2027 finalists revealed",
+   "link": "https://www.kbbreview.com/89261/news/exclusive-kbbreview-awards-2027-finalists-revealed/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-15T10:46:35+00:00",
+   "first_seen": "2026-12-16T01:24:02+00:00",
+   "snippet": "The wait is over! The finalists for the kbbreview Retail & Design Awards 2027 have been revealed exclusively in a special episode of The kbbreview…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89248/news/articad-launches-ai-presenter-add-on/",
+   "title": "ArtiCAD launches AI Presenter add-on",
+   "link": "https://www.kbbreview.com/89248/news/articad-launches-ai-presenter-add-on/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-15T09:33:10+00:00",
+   "first_seen": "2026-12-16T01:24:02+00:00",
+   "snippet": "KBB software company ArtiCAD has launched its new AI Presenter add-on, which brings AI-powered rendering and styling to its flagship design software."
+  },
+  {
+   "id": "https://www.kbbreview.com/89190/opinion/what-were-kbbreviews-most-read-opinion-articles-in-2026/",
+   "title": "What were kbbreview’s most-read opinion articles in 2026?",
+   "link": "https://www.kbbreview.com/89190/opinion/what-were-kbbreviews-most-read-opinion-articles-in-2026/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-15T08:00:00+00:00",
+   "first_seen": "2026-12-16T01:24:02+00:00",
+   "snippet": "With 2026 coming to a close, we take a look back through the archive and reveal the most-read opinion articles published on kbbreview this year."
+  },
   {
    "id": "https://www.kbbreview.com/89237/news/rangemaster-re-affirms-commitment-to-partner-network/",
    "title": "Rangemaster re-affirms commitment to partner network",
@@ -1701,16 +1751,6 @@
    "published": "2026-10-17T07:00:00+00:00",
    "first_seen": "2026-10-17T09:30:20+00:00",
    "snippet": "Press releases and announcements supplied directly by KBB brands, suppliers and service providers. Published as received and not produced or edited by the kbbreview editorial…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88184/news/german-investment-company-acquires-majority-stake-in-keuco/",
-   "title": "German investment company acquires majority stake in Keuco",
-   "link": "https://www.kbbreview.com/88184/news/german-investment-company-acquires-majority-stake-in-keuco/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-16T09:29:04+00:00",
-   "first_seen": "2026-10-16T09:57:08+00:00",
-   "snippet": "Investment firm Hannover Finanz Opportunities (HFO) has acquired a majority stake of German bathroom furnishings manufacturer Keuco, for an undisclosed sum."
   }
  ]
 }

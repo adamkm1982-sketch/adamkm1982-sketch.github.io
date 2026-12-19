@@ -1,7 +1,47 @@
 {
- "modified": "2026-12-18",
+ "modified": "2026-12-19",
  "keep_days": 60,
  "items": [
+  {
+   "id": "https://www.homebuilding.co.uk/rooms/kitchen/should-you-include-a-second-sink-in-your-kitchen-design/",
+   "title": "Should you include a second sink in your kitchen design – or is it simply an overindulgence?",
+   "link": "https://www.homebuilding.co.uk/rooms/kitchen/should-you-include-a-second-sink-in-your-kitchen-design",
+   "source": "Homebuilding & Renovating",
+   "topic": "sinks",
+   "published": "2026-12-19T07:00:00+00:00",
+   "first_seen": "2026-12-19T10:53:35+00:00",
+   "snippet": "Doubling up on sinks might seem like a good idea, but is it really but worth the extra space, plumbing considerations and expense? We examine…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89395/news/kitchens-international-opens-two-new-showrooms/",
+   "title": "Kitchens International opens two new showrooms",
+   "link": "https://www.kbbreview.com/89395/news/kitchens-international-opens-two-new-showrooms/",
+   "source": "kbbreview",
+   "topic": "kitchens",
+   "published": "2026-12-18T16:13:38+00:00",
+   "first_seen": "2026-12-19T10:53:35+00:00",
+   "snippet": "Scottish retailer Kitchens International is opening two new showrooms in Edinburgh and Glasgow this week, taking its total number of locations to four."
+  },
+  {
+   "id": "https://www.kbbreview.com/89386/opinion/wffs-nigel-fletcher-this-is-a-wake-up-call-for-every-fabricator/",
+   "title": "WFF’s Nigel Fletcher: ‘This is a wake-up call for every fabricator’",
+   "link": "https://www.kbbreview.com/89386/opinion/wffs-nigel-fletcher-this-is-a-wake-up-call-for-every-fabricator/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-18T12:30:06+00:00",
+   "first_seen": "2026-12-19T10:53:35+00:00",
+   "snippet": "With the HSE's inspection programme gathering speed, the WFF operations officer, Nigel Fletcher, believes now is the time for fabricators to get their houses in…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89354/news/kbbreview-announces-year-long-skills-gap-feature-for-2027/",
+   "title": "kbbreview launches new year-long series focusing on skills gap",
+   "link": "https://www.kbbreview.com/89354/news/kbbreview-announces-year-long-skills-gap-feature-for-2027/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-18T11:56:24+00:00",
+   "first_seen": "2026-12-19T10:53:35+00:00",
+   "snippet": "kbbreview will run a year-long feature series exploring the skills gap crisis throughout 2027."
+  },
   {
    "id": "https://www.kbbreview.com/89367/news/caesarstone-uk-reassures-retailers-us-bankruptcy-filing/",
    "title": "Caesarstone UK reassures retailers after US bankruptcy filing",
@@ -1811,26 +1851,6 @@
    "published": "2026-10-20T10:53:43+00:00",
    "first_seen": "2026-10-21T10:20:06+00:00",
    "snippet": "Miele has announced the death of former MD, Dr. Peter Christian Zinkann, at the age of 98. He held the role for several decades and…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88189/indepth/new-in-showrooms-october-2026/",
-   "title": "New in showrooms: October 2026",
-   "link": "https://www.kbbreview.com/88189/indepth/new-in-showrooms-october-2026/",
-   "source": "kbbreview",
-   "topic": "kitchens",
-   "published": "2026-10-20T07:00:00+00:00",
-   "first_seen": "2026-10-20T10:12:10+00:00",
-   "snippet": "Our regular round-up of new or redesigned KBB showrooms. This month we've got a number of retail businesses celebrating new openings and a relocated showroom…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88229/people/new-operations-manager-at-olive-barr/",
-   "title": "New operations manager at Olive & Barr",
-   "link": "https://www.kbbreview.com/88229/people/new-operations-manager-at-olive-barr/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-19T14:26:09+00:00",
-   "first_seen": "2026-10-20T10:12:10+00:00",
-   "snippet": "Kitchen retailer Olive & Barr has appointed Melissa Steele as its new operations manager, who joins with over 14 years of experience in the industry."
   }
  ]
 }

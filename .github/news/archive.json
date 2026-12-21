@@ -1,7 +1,51 @@
 {
- "modified": "2026-12-20",
+ "modified": "2026-12-21",
  "keep_days": 60,
  "items": [
+  {
+   "id": "https://www.kbbreview.com/89399/news/revealed-the-kbbreview-retail-design-awards-2027-shortlist/",
+   "title": "Revealed: The kbbreview Retail & Design Awards 2027 shortlist!",
+   "link": "https://www.kbbreview.com/89399/news/revealed-the-kbbreview-retail-design-awards-2027-shortlist/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-21T09:42:36+00:00",
+   "first_seen": "2026-12-21T13:18:21+00:00",
+   "snippet": "The wait is over! The finalists for the kbbreview Retail & Design Awards 2027 have officially been revealed, setting the scene for the industry's biggest…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89339/opinion/opinion-in-defence-of-distribution/",
+   "title": "Opinion: In defence of distribution",
+   "link": "https://www.kbbreview.com/89339/opinion/opinion-in-defence-of-distribution/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-21T08:00:00+00:00",
+   "first_seen": "2026-12-21T13:18:21+00:00",
+   "snippet": "With retailers still griping about the level of support they get from suppliers, Brett Jenkinson, retail channel director at PJH, thinks the value of reliable…"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYW1FRUpsYUloME1Vdm5tZC1PRTRKTG5NMXNFUzlsUEQwLVJQUmhoOTlxbktLeGhIck1sdThBUzZOUDJheE8wRXM5eWRlTUU3ZEhxNEVYLUFESU5jQmc2VnZsTmJkS3FmMkwweGVPeUJXeEt0bjQzdDdQaHVFYnIzOUQ4Q3NXSkxr/?oc=5",
+   "title": "UK health chiefs warn never tip 3 common cleaning products down the sink at Christmas",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYW1FRUpsYUloME1Vdm5tZC1PRTRKTG5NMXNFUzlsUEQwLVJQUmhoOTlxbktLeGhIck1sdThBUzZOUDJheE8wRXM5eWRlTUU3ZEhxNEVYLUFESU5jQmc2VnZsTmJkS3FmMkwweGVPeUJXeEt0bjQzdDdQaHVFYnIzOUQ4Q3NXSkxr?oc=5",
+   "source": "Cambridge News",
+   "topic": "sinks",
+   "published": "2026-12-20T13:06:00+00:00",
+   "first_seen": "2026-12-21T13:18:21+00:00",
+   "snippet": "",
+   "source_mode": "gnews",
+   "publisher_url": "https://www.cambridge-news.co.uk"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQclNoa3YwQTV2UXVPUXN5ZDhXRl9tSUlWSUo3WG40Q3ZfdDEwLTBqUmprVkNjeHAtTmw2UlZrbnVldDdwdlJicFBmTXdIdzkxV1FkWWNUb3hpRk53SEVzRENEU1c4c3VpcG1iRGw3RDVPSWFNclpOMGpVelVfc3JsVHhlSExKa1HSAYwBQVVfeXFMTlZkcUxuVTRPbVE2ZFdURU5ZbTI3ZFdmSXlRVnUwQi1IMlNjMFM4RU0tc2FOZW1KRVJWUWRWWExRRENMZVJHQWdvT1k0OTFydEJzaUFNYVpwb3FCdUxkUjJaUGlxU2kyRHZ6SHY5SGQ5bzNhaVRvYWpwQlVZdXFIUVVteFUyUUwxUF9qSzY/?oc=5",
+   "title": "UK safety chiefs say never pour three household cleaning products down sink",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQclNoa3YwQTV2UXVPUXN5ZDhXRl9tSUlWSUo3WG40Q3ZfdDEwLTBqUmprVkNjeHAtTmw2UlZrbnVldDdwdlJicFBmTXdIdzkxV1FkWWNUb3hpRk53SEVzRENEU1c4c3VpcG1iRGw3RDVPSWFNclpOMGpVelVfc3JsVHhlSExKa1HSAYwBQVVfeXFMTlZkcUxuVTRPbVE2ZFdURU5ZbTI3ZFdmSXlRVnUwQi1IMlNjMFM4RU0tc2FOZW1KRVJWUWRWWExRRENMZVJHQWdvT1k0OTFydEJzaUFNYVpwb3FCdUxkUjJaUGlxU2kyRHZ6SHY5SGQ5bzNhaVRvYWpwQlVZdXFIUVVteFUyUUwxUF9qSzY?oc=5",
+   "source": "Daily Express",
+   "topic": "sinks",
+   "published": "2026-12-20T07:58:00+00:00",
+   "first_seen": "2026-12-21T13:18:21+00:00",
+   "snippet": "",
+   "source_mode": "gnews",
+   "publisher_url": "https://www.express.co.uk"
+  },
   {
    "id": "https://www.homebuilding.co.uk/rooms/kitchen/should-you-include-a-second-sink-in-your-kitchen-design/",
    "title": "Should you include a second sink in your kitchen design – or is it simply an overindulgence?",
@@ -1751,36 +1795,6 @@
    "published": "2026-10-22T13:54:52+00:00",
    "first_seen": "2026-10-23T10:15:11+00:00",
    "snippet": "Neff has announced plans to open its first-ever UK appliance showroom on Wigmore Street, with the launch set to coincide with the company’s milestone 150th…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88259/indepth/smegs-daniel-hadley-italy-is-a-land-built-on-cooking-and-coffee/",
-   "title": "Smeg’s Daniel Hadley: ‘Italy is a land built on cooking and coffee’",
-   "link": "https://www.kbbreview.com/88259/indepth/smegs-daniel-hadley-italy-is-a-land-built-on-cooking-and-coffee/",
-   "source": "kbbreview",
-   "topic": "kitchens",
-   "published": "2026-10-22T07:00:00+00:00",
-   "first_seen": "2026-10-23T10:15:11+00:00",
-   "snippet": "Having recently released its first new aesthetic product line in over a decade, Smeg UK’s MD Daniel Hadley explains how the iconic Italian brand is…"
-  },
-  {
-   "id": "https://www.idealhome.co.uk/all-rooms/small-appliances/jamie-oliver-20-minute-meals-air-fryer-use/",
-   "title": "Jamie Oliver’s secret weapon for fast weeknight meals might already be on your kitchen worktop",
-   "link": "https://www.idealhome.co.uk/all-rooms/small-appliances/jamie-oliver-20-minute-meals-air-fryer-use",
-   "source": "Ideal Home",
-   "topic": "sinks",
-   "published": "2026-10-22T07:00:00+00:00",
-   "first_seen": "2026-10-23T10:15:11+00:00",
-   "snippet": "How he uses it to make healthy dinners in 20 minutes flat"
-  },
-  {
-   "id": "https://www.kbbreview.com/88284/news/hafele-branches-out-into-flooring-products/",
-   "title": "Häfele branches out into flooring products",
-   "link": "https://www.kbbreview.com/88284/news/hafele-branches-out-into-flooring-products/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-21T11:40:36+00:00",
-   "first_seen": "2026-10-23T10:15:11+00:00",
-   "snippet": "Häfele UK has partnered with Palio by Karndean to offer its products to customers, saying that the partnership will allow it to significantly expand its…"
   }
  ]
 }

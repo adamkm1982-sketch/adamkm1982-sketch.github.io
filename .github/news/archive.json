@@ -1,7 +1,57 @@
 {
- "modified": "2026-12-21",
+ "modified": "2026-12-22",
  "keep_days": 60,
  "items": [
+  {
+   "id": "https://www.kbbreview.com/89352/indepth/one-last-thing-kevin-holmes-bhid-group-ceo/",
+   "title": "One last thing: Kevin Holmes, BHID Group CEO",
+   "link": "https://www.kbbreview.com/89352/indepth/one-last-thing-kevin-holmes-bhid-group-ceo/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-22T08:01:00+00:00",
+   "first_seen": "2026-12-22T12:51:02+00:00",
+   "snippet": "Having recently stepped into the role of BHID Group CEO, Kevin Holmes reveals his proudest moment, what he'd change about the industry, and what advice…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89343/indepth/masterclass-steve-tough-invest-rather-than-doing-nothing/",
+   "title": "Masterclass’ Steve Tough: ‘Invest rather than doing nothing’",
+   "link": "https://www.kbbreview.com/89343/indepth/masterclass-steve-tough-invest-rather-than-doing-nothing/",
+   "source": "kbbreview",
+   "topic": "kitchens",
+   "published": "2026-12-22T08:00:00+00:00",
+   "first_seen": "2026-12-22T12:51:02+00:00",
+   "snippet": "Masterclass Kitchens has achieved double-digit growth despite the unpredictable market - so how do you stand out in a crowded market and help retailers sell…"
+  },
+  {
+   "id": "https://www.kbbreview.com/89429/news/bifis-celebrates-highest-retention-rates-since-covid/",
+   "title": "BIFIS celebrates highest retention rates since COVID",
+   "link": "https://www.kbbreview.com/89429/news/bifis-celebrates-highest-retention-rates-since-covid/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-21T15:00:57+00:00",
+   "first_seen": "2026-12-22T12:51:02+00:00",
+   "snippet": "BIFIS saw its average membership retention rate boosted to its highest level since COVID, which the organisation says is particularly encouraging given the current market."
+  },
+  {
+   "id": "https://www.kbbreview.com/89426/news/cyncly-launches-time-saving-ai-render-tool/",
+   "title": "Cyncly launches time-saving AI Render tool",
+   "link": "https://www.kbbreview.com/89426/news/cyncly-launches-time-saving-ai-render-tool/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-21T14:31:27+00:00",
+   "first_seen": "2026-12-22T12:51:02+00:00",
+   "snippet": "Cyncly has launched a new AI-powered rendering tool for its Winner Flex platform, which the company says reduces the time retailers spend preparing customer presentations."
+  },
+  {
+   "id": "https://www.kbbreview.com/89423/news/egger-warns-of-continued-market-challenges-despite-rising-sales/",
+   "title": "Egger warns of continued market challenges despite rising sales",
+   "link": "https://www.kbbreview.com/89423/news/egger-warns-of-continued-market-challenges-despite-rising-sales/",
+   "source": "kbbreview",
+   "topic": "industry",
+   "published": "2026-12-21T13:58:17+00:00",
+   "first_seen": "2026-12-22T12:51:02+00:00",
+   "snippet": "Materials giant Egger has reported a increase in half-year revenues, but earnings fall in its furniture and interiors division."
+  },
   {
    "id": "https://www.kbbreview.com/89399/news/revealed-the-kbbreview-retail-design-awards-2027-shortlist/",
    "title": "Revealed: The kbbreview Retail & Design Awards 2027 shortlist!",
@@ -1765,36 +1815,6 @@
    "published": "2026-10-23T13:38:43+00:00",
    "first_seen": "2026-10-24T09:38:23+00:00",
    "snippet": "Sharps Furniture has opened a new “more design-led” concept store in Rugby, and says that it intends to roll out further stores using this format…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88295/news/next125-opens-first-concept-store-in-ireland/",
-   "title": "next125 opens first Concept Store in Ireland",
-   "link": "https://www.kbbreview.com/88295/news/next125-opens-first-concept-store-in-ireland/",
-   "source": "kbbreview",
-   "topic": "kitchens",
-   "published": "2026-10-22T15:41:12+00:00",
-   "first_seen": "2026-10-23T10:15:11+00:00",
-   "snippet": "Premium German kitchen brand next125 has officially opened its latest Concept Store, next125 Waterford, which marks the first store of its kind in Ireland."
-  },
-  {
-   "id": "https://www.kbbreview.com/88234/podcast/what-is-the-kbsa-for/",
-   "title": "What is the KBSA for?",
-   "link": "https://www.kbbreview.com/88234/podcast/what-is-the-kbsa-for/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-22T15:39:25+00:00",
-   "first_seen": "2026-10-23T10:15:11+00:00",
-   "snippet": "There’s a lot changing at the KBSA, new MD Luke Wedgbury reveals his ambitions to transform the association from the inside out."
-  },
-  {
-   "id": "https://www.kbbreview.com/88289/news/neff-to-open-first-ever-uk-showroom-next-year/",
-   "title": "Neff to open first-ever UK showroom next year",
-   "link": "https://www.kbbreview.com/88289/news/neff-to-open-first-ever-uk-showroom-next-year/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-22T13:54:52+00:00",
-   "first_seen": "2026-10-23T10:15:11+00:00",
-   "snippet": "Neff has announced plans to open its first-ever UK appliance showroom on Wigmore Street, with the launch set to coincide with the company’s milestone 150th…"
   }
  ]
 }

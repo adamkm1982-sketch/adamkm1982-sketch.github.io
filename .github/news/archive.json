@@ -1,5 +1,5 @@
 {
- "modified": "2026-12-22",
+ "modified": "2026-12-23",
  "keep_days": 60,
  "items": [
   {
@@ -1775,46 +1775,6 @@
    "published": "2026-10-26T08:00:00+00:00",
    "first_seen": "2026-10-26T11:17:59+00:00",
    "snippet": "With AI now firmly here and no longer just on its way, Joe Hurles at Tec Lifestyle thinks retailers need to start seeing the technology…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88309/newswire/supplier-newswire-october-24-2026/",
-   "title": "Supplier Newswire: October 24, 2026",
-   "link": "https://www.kbbreview.com/88309/newswire/supplier-newswire-october-24-2026/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-24T07:00:00+00:00",
-   "first_seen": "2026-10-24T09:38:23+00:00",
-   "snippet": "Press releases and announcements supplied directly by KBB brands, suppliers and service providers. Published as received and not produced or edited by the kbbreview editorial…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88321/news/magnet-picks-cherry-red-morello-as-its-colour-of-the-year/",
-   "title": "Magnet picks cherry-red Morello as its colour of the year",
-   "link": "https://www.kbbreview.com/88321/news/magnet-picks-cherry-red-morello-as-its-colour-of-the-year/",
-   "source": "kbbreview",
-   "topic": "kitchens",
-   "published": "2026-10-23T15:29:53+00:00",
-   "first_seen": "2026-10-24T09:38:23+00:00",
-   "snippet": "National kitchen retailer Magnet has selected “Morello” to be its colour of the year for 2027, and says it believes it is the first UK…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88318/people/rak-ceramics-welcomes-new-specification-manager/",
-   "title": "RAK Ceramics welcomes new specification manager",
-   "link": "https://www.kbbreview.com/88318/people/rak-ceramics-welcomes-new-specification-manager/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-23T14:59:15+00:00",
-   "first_seen": "2026-10-24T09:38:23+00:00",
-   "snippet": "Liam Webb has joined RAK Ceramics as a new specification manager for the North, bringing more than 10 years of industry experience to the role."
-  },
-  {
-   "id": "https://www.kbbreview.com/88306/news/sharps-unveils-new-concept-store-model/",
-   "title": "Sharps unveils new concept store model",
-   "link": "https://www.kbbreview.com/88306/news/sharps-unveils-new-concept-store-model/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-23T13:38:43+00:00",
-   "first_seen": "2026-10-24T09:38:23+00:00",
-   "snippet": "Sharps Furniture has opened a new “more design-led” concept store in Rugby, and says that it intends to roll out further stores using this format…"
   }
  ]
 }

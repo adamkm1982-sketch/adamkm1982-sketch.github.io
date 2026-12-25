@@ -1,5 +1,5 @@
 {
- "modified": "2026-12-23",
+ "modified": "2026-12-25",
  "keep_days": 60,
  "items": [
   {
@@ -1755,26 +1755,6 @@
    "published": "2026-10-27T08:00:00+00:00",
    "first_seen": "2026-10-27T10:42:45+00:00",
    "snippet": "With the threat of silicosis now a national news item, Clare Howcutt-Kelly believes retailers have a unique role to play in helping to prevent further…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88335/news/triton-calls-for-hot-water-demand-to-be-recognised-in-sap/",
-   "title": "Triton calls for hot water demand to be recognised in SAP",
-   "link": "https://www.kbbreview.com/88335/news/triton-calls-for-hot-water-demand-to-be-recognised-in-sap/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-26T11:10:41+00:00",
-   "first_seen": "2026-10-26T11:17:59+00:00",
-   "snippet": "Shower manufacturer Triton Showers says current assessment methods focus too heavily on heating efficiency, rather than reducing water consumption."
-  },
-  {
-   "id": "https://www.kbbreview.com/88250/opinion/opinion-the-ai-age-is-well-underway/",
-   "title": "Opinion: The AI-age is well underway",
-   "link": "https://www.kbbreview.com/88250/opinion/opinion-the-ai-age-is-well-underway/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-26T08:00:00+00:00",
-   "first_seen": "2026-10-26T11:17:59+00:00",
-   "snippet": "With AI now firmly here and no longer just on its way, Joe Hurles at Tec Lifestyle thinks retailers need to start seeing the technology…"
   }
  ]
 }

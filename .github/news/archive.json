@@ -1,5 +1,5 @@
 {
- "modified": "2026-12-26",
+ "modified": "2026-12-27",
  "keep_days": 60,
  "items": [
   {
@@ -1665,46 +1665,6 @@
    "published": "2026-10-28T13:58:49+00:00",
    "first_seen": "2026-10-29T11:37:19+00:00",
    "snippet": "Flair Showers held a Bathroom Design Consultation Day with merchant group Beggs and Partners in Belfast on 22 October."
-  },
-  {
-   "id": "https://www.kbbreview.com/88479/news/merlyn-and-vado-smash-pink-ribbon-fundraising-goal/",
-   "title": "Merlyn and Vado smash Pink Ribbon fundraising goal",
-   "link": "https://www.kbbreview.com/88479/news/merlyn-and-vado-smash-pink-ribbon-fundraising-goal/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-28T09:35:13+00:00",
-   "first_seen": "2026-10-28T11:26:58+00:00",
-   "snippet": "Staff from Merlyn and Vado recently completed the Derbyshire Three Peaks Challenge, raising almost £8,000 in support of the Pink Ribbon Foundation."
-  },
-  {
-   "id": "https://www.idealhome.co.uk/open-house/leah-hodson-3-ways-i-make-kitchen-worktops-feel-cosy-not-cluttered/",
-   "title": "I found 3 clever ways to make kitchen worktops feel cosy without adding clutter",
-   "link": "https://www.idealhome.co.uk/open-house/leah-hodson-3-ways-i-make-kitchen-worktops-feel-cosy-not-cluttered",
-   "source": "Ideal Home",
-   "topic": "sinks",
-   "published": "2026-10-28T09:30:00+00:00",
-   "first_seen": "2026-10-28T11:26:58+00:00",
-   "snippet": "Worktops can be tricky to get right, but a few clever styling choices can make all the difference"
-  },
-  {
-   "id": "https://www.kbbreview.com/88475/news/breaking-shaws-of-darwen-to-leave-uk-market/",
-   "title": "BREAKING: Shaws of Darwen to leave UK market",
-   "link": "https://www.kbbreview.com/88475/news/breaking-shaws-of-darwen-to-leave-uk-market/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-27T19:11:50+00:00",
-   "first_seen": "2026-10-28T11:26:58+00:00",
-   "snippet": "Following the recent shock news that it was significantly increasing its prices, Shaws of Darwen has confirmed it is pulling out of the UK market…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88396/news/queen-camilla-pays-a-visit-to-marlborough-tiles/",
-   "title": "Queen Camilla pays a visit to Marlborough Tiles",
-   "link": "https://www.kbbreview.com/88396/news/queen-camilla-pays-a-visit-to-marlborough-tiles/",
-   "source": "kbbreview",
-   "topic": "industry",
-   "published": "2026-10-27T14:35:36+00:00",
-   "first_seen": "2026-10-28T11:26:58+00:00",
-   "snippet": "Her Majesty Queen Camilla recently paid a visit to the historic Marlborough Tiles factory, with her visit also coinciding with the brand’s 90th anniversary this…"
   }
  ]
 }

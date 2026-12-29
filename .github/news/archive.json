@@ -1,5 +1,5 @@
 {
- "modified": "2026-12-28",
+ "modified": "2026-12-29",
  "keep_days": 60,
  "items": [
   {
@@ -1625,16 +1625,6 @@
    "published": "2026-10-31T08:00:00+00:00",
    "first_seen": "2026-10-31T10:59:51+00:00",
    "snippet": "I swapped my regular kitchen tap for a boiling water tap on a DIY basis – here's what you need to know if you plan…"
-  },
-  {
-   "id": "https://www.kbbreview.com/88511/news/diy-kitchens-to-open-scotlands-largest-showroom/",
-   "title": "DIY Kitchens to open Scotland’s ‘largest showroom’",
-   "link": "https://www.kbbreview.com/88511/news/diy-kitchens-to-open-scotlands-largest-showroom/",
-   "source": "kbbreview",
-   "topic": "kitchens",
-   "published": "2026-10-30T12:45:34+00:00",
-   "first_seen": "2026-10-31T10:59:51+00:00",
-   "snippet": "National-scale online retailer DIY Kitchens is set to open the doors to its first Scottish showroom this weekend, claiming it to be the largest kitchen…"
   }
  ]
 }

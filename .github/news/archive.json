@@ -1,5 +1,5 @@
 {
- "modified": "2026-12-29",
+ "modified": "2026-12-30",
  "keep_days": 60,
  "items": [
   {
@@ -1615,16 +1615,6 @@
    "published": "2026-10-31T14:00:00+00:00",
    "first_seen": "2026-11-01T11:54:50+00:00",
    "snippet": "It's packed full of functionality"
-  },
-  {
-   "id": "https://www.homebuilding.co.uk/rooms/kitchen/how-to-install-a-boiling-water-tap/",
-   "title": "Switching my regular kitchen tap for a boiling water model is one of the best (and easiest) kitchen upgrades I've done myself",
-   "link": "https://www.homebuilding.co.uk/rooms/kitchen/how-to-install-a-boiling-water-tap",
-   "source": "Homebuilding & Renovating",
-   "topic": "sinks",
-   "published": "2026-10-31T08:00:00+00:00",
-   "first_seen": "2026-10-31T10:59:51+00:00",
-   "snippet": "I swapped my regular kitchen tap for a boiling water tap on a DIY basis – here's what you need to know if you plan…"
   }
  ]
 }
